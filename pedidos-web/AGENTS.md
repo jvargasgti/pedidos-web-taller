@@ -30,6 +30,14 @@ Portal web de pedidos de una distribuidora. Moderniza **Pedidos Legado** (Delphi
 - `tests/PedidosWeb.Core.Tests/`: tests xUnit. Un archivo de tests por clase.
 - `docs/`: documentación del equipo (por ejemplo, `docs/mapa-sdlc.md`).
 
+## Flujo spec-first
+
+- Las specs viven en `docs/specs/folio/`.
+- Se avanza siempre en este orden: `intent.md` → `spec.md` → `plan.md` → `tasks.md`.
+- Sin spec aprobada no se escribe código.
+- Sin leer el diff no se hace commit.
+- Cada tarea de `tasks.md` es un paso chico, de unas ~80 líneas de cambio.
+
 ## Definition of Done
 
 - Compila sin warnings nuevos.
